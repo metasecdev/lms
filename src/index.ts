@@ -186,6 +186,9 @@ if (commandArguments.includes("-v") || commandArguments.includes("--version")) {
   process.exit(0);
 }
 
+// Make this file a module so TypeScript emits a .js file
+export {};
+
 // Here we manually pass in the arguments to avoid Commander.js's built-in parsing of process.argv
 // which can interfere with our custom handling of no-argument case above.
 //
